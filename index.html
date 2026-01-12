@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+ <!-- HEADER -->
+  <header class="magic-header">
+    <div class="glow"></div>
+
+    <div class="header-inner">
+      <div class="logo">
+        <span>✦</span> BRIGHTWORLD
+      </div>
+
+      <nav>
+        <ul class="header-ul">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./about-us.html">About Us</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              Collection
+            </a>
+            <ul class="dropdown-menu ">
+              <li><a class="dropdown-item" href="./bulb.html">Bulbs</a></li>
+              <li><a class="dropdown-item" href="./led-soptlight.html">Spot Lights</a></li>
+              <li><a class="dropdown-item" href="./decoration-light.html">Decoration Lights</a></li>
+
+              <li><a class="dropdown-item" href="./smart-light.html">Smart Lights</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Brands
+            </a>
+            <ul class="dropdown-menu ">
+              <li><a class="dropdown-item" href="./phillips.html">Phillips</a></li>
+              <li><a class="dropdown-item" href="./orient.html">Orient</a></li>
+              <li><a class="dropdown-item" href="./paklight.html">Pak light</a></li>
+            </ul>
+          </li>
+          <li><a href="./gallery.html">Gallery</a></li>
+          <li><a href="./feedback.html">Feedback/Quries</a></li>
+          <li><a href="./contact.html">Contact us</a></li>
+        </ul>
+      </nav>
+
+      <div class="right">
+        <span>English</span>
+        <span>USD</span>
+        <span>🛒</span>
+      </div>
+    </div>
+  </header>
+  <!-- SALE BAR -->
+  <div class="sale">
+    Summer Sale! Make purchases for a minimum of $1000 and receive a free Aura Lamp.
+  </div>
+  <!-- FLOATING ALERT CARD -->
+
+  <div class="theme-card theme-warm" id="themeCard">
+    <div class="close" onclick="this.parentElement.style.display='none'">×</div>
+
+    <div class="lamp">
+      <div class="wood"></div>
+      <div class="arm"></div>
+      <div class="rope"></div>
+      <div class="glow"></div>
+      <div class="bulb"></div>
+    </div>
+
+    <div class="content">
+      <h3>Luxury Lighting Mood</h3>
+      <p>Designed to elevate modern interiors with warmth & elegance.</p>
+
+      <div class="buttons">
+        <button onclick="setTheme('warm')">Warm</button>
+        <button onclick="setTheme('dark')">Dark</button>
+        <button onclick="setTheme('royal')">Royal</button>
+      </div>
+    </div>
+  </div>
+  <!-- sidebar side -->
+  <div class="sidebar">
+    <div class="item">
+      <img class="img-side" src="./images/sidebar-img1.avif">
+      <span><a href="#lamp">FLOOR LAMP</a></span>
+    </div>
+
+    <div class="item">
+      <img class="img-side" src="./images/sidebar-img2.avif">
+      <span><a href="#lamp">CEILING LAMP</a></span>
+    </div>
+
+    <div class="item">
+      <img class="img-side" src="./images/sidebar-img3.avif">
+      <span><a href="#lamp">DESK LAMPS</a></span>
+    </div>
+
+    <div class="item">
+      <img class="img-side" src="./images/sidebar-img4.avif">
+      <span><a href="#lamp">TABLE LAMPS</a></span>
+    </div>
+
+  </div>
+  <div id="carouselExampleCaptions" class="carousel slide">
+
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="./images/light-side.jpg" class="d-block w-100" alt="...">
+
+      </div>
+
+
+    </div>
+    <br>
+    <br>
+    <h1 class="about-h1">Our Modern Lighting Projects</h1>
+    <br>
+    <div class="row">
+      <div class="col"><img src="./images/Bespoke-Lighting-Trends-for-Modern-Homes-1024x585 (1).webp" id="pro-img1"
+          class="img-fluid" alt="..."></div>
+      <div class="col"><img src="./images/6643226b8b3314c2ad0e2af9_optimized_1024_c1024x1024-0x0.webp"  style="height: 49vh;" class="img-fluid"
+          alt="..."></div>
+      <div class="col"><img
+          src="./images/In-this-open-plan-apartment-the-living-rooms-gray-theme-is-highlighted-by-a-sleek-TV-and-matching-furniture.jpg"style="height: 49vh;"
+          class="img-fluid" alt="..."></div>
+      <div class="col"><img src="./images/1680141870_design-pibig-info-p-kavkazskii-interer-dizain-krasivo-1.jpg"
+          id="pro-img" class="img-fluid" alt="..."></div>
+    </div>
+    <!-- ABOUT SECTION -->
+    <section class="about-section">
+      <div class="about-container">
+
+        <div class="about-grid">
+          <!-- LEFT -->
+          <div class="about-left">
+            <h1>Lighting Solutions That Elevate Your Space and Lifestyle.</h1>
+            <p class="about-subtitle">
+              Exceptional spaces begin with exceptional lighting. </p>
+          </div>
+
+          <!-- RIGHT -->
+          <div class="about-right">
+            <h2>Place the Right Accents with Modern Lights by Bright World</h2>
+            <p>
+              We closely cooperate with our clients to fully understand their needs
+              and goals during the early stages of the project. We provide accurate
+              lighting analysis, detailed specifications, schedules for A/V integration,
+              detailed fixture design, and more.
+            </p>
+            <p>
+              Our true passion is the art of integrating light within architecture.
+              We have completed over 2000 residential projects and built complex
+              lighting system designs nearly in every interior and exterior imaginable.
+            </p>
+          </div>
+        </div>
+
+        <!-- STATS -->
+        <div class="about-stats">
+          <div class="stat-box">
+            <h3>15K <span>+</span></h3>
+            <p>Lamps installed in 2023</p>
+          </div>
+
+          <div class="stat-box">
+            <h3>298</h3>
+            <p>Custom solutions</p>
+          </div>
+
+          <div class="stat-box">
+            <h3>2K <span>+</span></h3>
+            <p>Clients in the USA</p>
+          </div>
+
+          <div class="stat-boxs">
+            <h3>599</h3>
+            <p>Large-scale projects</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <br>
+    <br>
+    <br><br>
+    <!-- lamp side -->
+    <section id="lamp">
+      <h1 class="about-h1">FROM OUR BLOG</h1>
+      <h5 class="h5 text-center">A light is a fundamental source of illumination that provides brightness and visibility
+        in our surroundings.</h5>
+      <br>
+      <div class="row">
+        <div id="lamp-sale-f" class="col">
+          <div class="card" style="width: 28rem;">
+            <img src="./images/floorlamp.png" class="img-fluid" alt="...">
+            <div class="card-body">
+              <h5 class="card-title text-center">Floor Lamp</h5>
+              <p class="card-text text-center">As part of our exclusive Summer Sale, customers who complete a qualifying
+                purchase of $200 or more will receive a complimentary Lamp. </p>
+              <a href="./contact.html" class="btn-get">Get Now</a>
+            </div>
+          </div>
+        </div>
+        <div id="lamp-sale" class="col">
+          <div class="card" style="width: 28rem;">
+            <img src="./images/CEILING LAMP.png" class="img-fluid" alt="...">
+            <div class="card-body">
+              <h5 class="card-title text-center">Ceiling Lamp</h5>
+              <p class="card-text  text-center">As part of our exclusive Summer Sale, customers who complete a
+                qualifying purchase of $200 or more will receive a complimentary Lamp. </p>
+              <a href="./contact.html" class="btn-get">Get Now</a>
+            </div>
+          </div>
+        </div>
+        <div id="lamp-sale" class="col">
+          <div class="card" style="width: 28rem;">
+            <img src="./images/DESK LAMPS.png" class="img-fluid" alt="...">
+            <div class="card-body">
+              <h5 class="card-title text-center">Desk Lamp</h5>
+              <p class="card-text text-center">As part of our exclusive Summer Sale, customers who complete a qualifying
+                purchase of $200 or more will receive a complimentary Lamp. </p>
+              <a href="./contact.html" class="btn-get">Get Now</a>
+            </div>
+          </div>
+        </div>
+        <div id="lamp-sale" class="col">
+          <div class="card" style="width: 28rem;">
+            <img src="./images/TABLE LAMPS.png" class="img-fluid" alt="...">
+            <div class="card-body">
+              <h5 class="card-title text-center">Table Lamp</h5>
+              <p class="card-text text-center">As part of our exclusive Summer Sale, customers who complete a qualifying
+                purchase of $200 or more will receive a complimentary Lamp.</p>
+              <a href="./contact.html" class="btn-get">Get Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- subscribe page -->
+    <section class="subscribe-section">
+      <div class="subscribe-left">
+        <h2>Subscribe Now</h2>
+        <p>Get our latest news, special offers, and design ideas.</p>
+      </div>
+
+      <div class="subscribe-right">
+
+        <input type="email" class="form-control is-valid" id="validationServer01" placeholder="E-mail" required>
+        <div class="valid-feedback">
+          <button>Subscribe</button>
+        </div>
+    </section>
+
+    <!-- footer side -->
+    <footer class="foot-footer">
+      <div class="foot-container">
+
+        <!-- Brand -->
+        <div class="foot-brand">
+          <h2><span>B</span>RIGHT <span>W</span>ORLD</h2>
+          <p>We provide lightning solutions for homes and businesses. Prizma Studio develops lightning projects
+            and creates unique light fixtures..</p>
+
+          <div class="foot-socials">
+            <a href="#">✉</a>
+            <a href="#">◉</a>
+            <a href="#">▣</a>
+            <a href="#">▶</a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="foot-links">
+          <h4>Explore</h4>
+          <a href="./index.html">Home</a>
+          <a href="./about-us.html">About us</a>
+          <a href="./phillips.html">Collection</a>
+          <a href="./bulb.html">Brand</a>
+          <a href="./gallery.html">Gallery</a>
+          <a href="./feedback.html">Feedback/Quries</a>
+          <a href="./contact.html">Contact us</a>
+        </div>
+
+        <!-- Products -->
+        <div class="foot-links">
+          <h4>Our lamps</h4>
+          <a href="#lamp">FLOOR LAMP</a>
+          <a href="#lamp">CEILING LAMP</a>
+          <a href="#lamp">DESK LAMPS</a>
+          <a href="#lamp">TABLE LAMPS</a>
+        </div>
+
+        <!-- Contact Card -->
+        <div class="foot-card">
+          <p><strong>Visit</strong> Brooklyn, NY</p>
+          <p><strong>Email</strong> BRIGHTWORLD@gmail.com</p>
+          <p><strong>Call</strong> +1 (234) 567-8900</p>
+
+        </div>
+
+      </div>
+
+      <div class="foot-bottom">
+        © 2025 BRIGHTWORLD
+      </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"></script>
+
+</body>
+
+</html>

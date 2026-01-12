@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Query & Feedback</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body class="page-body">
+
+  <header class="site-header">
+    <h1 class="site-title">✨ Query & Feedback</h1>
+    <nav class="nav-links">
+      <a href="#feedback">Feedback</a>
+      <a href="#queries">Queries</a> 👉🏻
+      <a href="./index.html">Home</a>
+    </nav>
+  </header>
+
+  <!-- FEEDBACK SECTION -->
+  <section id="feedback" class="section">
+    <div class="card-page feedback-card">
+      <h2 class="card-title">Give Feedback 💬</h2>
+      <p class="card-subtitle">Your feedback helps us improve</p>
+
+      <div class="success-message" id="feedbackSuccess">Thank you for your feedback!</div>
+      <div class="error-message" id="feedbackError"></div>
+
+      <form id="feedbackForm" class="feedback-form">
+        <input class="form-input" type="text" id="name" placeholder="Your Name">
+        <input class="form-input" type="email" id="email" placeholder="Email">
+
+        <div class="rating">
+          <span data-value="1">😡</span>
+          <span data-value="2">😕</span>
+          <span data-value="3">😐</span>
+          <span data-value="4">😊</span>
+          <span data-value="5">😍</span>
+        </div>
+
+        <textarea class="form-textarea" id="message" placeholder="Write your feedback..."></textarea>
+        <button type="submit" class="btn-primary feedback-btn">
+          Submit Feedback
+        </button>
+
+      </form>
+    </div>
+  </section>
+
+  <!-- QUERY SECTION -->
+  <section id="queries" class="section">
+    <div class="query-container">
+      <h2 class="section-title">How can we help you? 🤝</h2>
+
+      <div class="query-cards">
+        <div class="query-card" onclick="selectCard(this,'Technical Issue')">
+          <span>🛠</span>
+          <h3>Technical Issue</h3>
+        </div>
+        <div class="query-card" onclick="selectCard(this,'Idea / Suggestion')">
+          <span>💡</span>
+          <h3>Idea / Suggestion</h3>
+        </div>
+        <div class="query-card" onclick="selectCard(this,'Website Experience')">
+          <span>🖥️</span>
+          <h3>Website Experience</h3>
+        </div>
+        <div class="query-card" onclick="selectCard(this,'Product Issue')">
+          <span>🛒</span>
+          <h3>Product Issue</h3>
+        </div>
+      </div>
+
+      <form onsubmit="submitQuery(event)" class="query-form">
+        <div id="queryBox" class="query-box">
+          <h3 id="queryTitle" class="query-title"></h3>
+          <textarea id="queryText" class="form-textarea" placeholder="Describe your query..."></textarea>
+          <div class="error-message" id="queryError"></div>
+          <button class="btn-primary">Send Message</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">© 2025 Query & Feedback</footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

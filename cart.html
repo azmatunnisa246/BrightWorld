@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Bright World | Cart</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="add-cart-body">
+
+  <header class="add-cart-header">
+    <h2>🛒 Your Cart</h2>
+    <a href="./index.html">← Continue Shopping</a>
+  </header>
+
+  <div class="add-cart-wrapper">
+
+    <table class="add-cart-table">
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Price</th>
+          <th>Quantity</th>
+          <th>Total</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>
+            <div class="add-cart-product">
+              <strong>BrightWorld Lights</strong>
+            </div>
+          </td>
+
+          <td class="add-cart-price">$<span id="price">3500</span></td>
+
+          <td>
+            <div class="add-cart-qty">
+              <button onclick="decrease()">−</button>
+              <span id="qty">1</span>
+              <button onclick="increase()">+</button>
+            </div>
+          </td>
+
+          <td>$<span id="total">3500</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="add-cart-summary">
+      <h3>Grand Total: $<span id="grand">35</span></h3>
+      <a class="proceed-bth" href="./checkout.html"><button>Proceed to Checkout →</button></a>
+    </div>
+
+  </div>
+<!-- ===== GIFT SELECTION WITH IMAGES ===== -->
+<div class="gift-select-wrapper">
+  <h2>🎁 Select Your Free Gift Lamp</h2>
+  <p>Purchase above <strong>$1000</strong> and choose <strong>ONE</strong> lamp as a gift</p>
+
+  <div class="gift-options">
+
+    <label class="gift-option">
+      <input type="radio" name="gift">
+      <div class="gift-card">
+        <img src="./images/sidebar-img1.avif" alt="Golden Lamp">
+        <h4>Floor Lamp</h4>
+      </div>
+    </label>
+
+    <label class="gift-option">
+      <input type="radio" name="gift">
+      <div class="gift-card">
+        <img src="./images/sidebar-img2.avif" alt="Crystal Lamp">
+        <h4>Ceiling Lamp</h4>
+      </div>
+    </label>
+
+    <label class="gift-option">
+      <input type="radio" name="gift">
+      <div class="gift-card">
+        <img src="./images/sidebar-img3.avif" alt="Modern Lamp">
+        <h4>Desk Lamp</h4>
+      </div>
+    </label>
+
+    <label class="gift-option">
+      <input type="radio" name="gift">
+      <div class="gift-card">
+        <img src="./images/sidebar-img4.avif" alt="Classic Lamp">
+        <h4>Table Lamp</h4>
+      </div>
+    </label>
+
+  </div>
+
+  <span class="gift-note">
+    * One lamp will be added as a FREE gift at checkout
+  </span>
+</div>
+
+  <footer class="add-cart-footer">
+    © 2026 Bright World
+  </footer>
+
+  <script>
+    let price = 35;
+    let qty = 1;
+
+    function increase() {
+      qty++;
+      updateCart();
+    }
+
+    function decrease() {
+      if (qty > 1) {
+        qty--;
+        updateCart();
+      }
+    }
+
+    function updateCart() {
+      let total = price * qty;
+      document.getElementById("qty").innerText = qty;
+      document.getElementById("total").innerText = total;
+      document.getElementById("grand").innerText = total;
+    }
+  </script>
+
+</body>
+
+</html>
